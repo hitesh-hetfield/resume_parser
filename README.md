@@ -5,13 +5,13 @@ This project demonstrates a full end-to-end pipeline including text extraction, 
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🔹 **1. Multi-format Resume Support**
+### **1. Multi-format Resume Support**
 - Reads `.pdf`, `.docx`, and `.doc` resumes  
 - Uses `pdfplumber`, `python-docx`, `docx2txt`
 
-### 🔹 **2. Transformer Integration (BERT + SBERT)**
+### **2. Transformer Integration (BERT + SBERT)**
 - **BERT NER** (`dslim/bert-base-NER`) for:
   - Candidate name detection  
   - Entity hints (skills, organizations)
@@ -22,7 +22,7 @@ This project demonstrates a full end-to-end pipeline including text extraction, 
   - KMeans clustering of experience sections  
   - ML-powered structural understanding
 
-### 🔹 **3. Information Extracted**
+### **3. Information Extracted**
 - **Contact Info**: Name, email, phone  
 - **Education**: Degree, institution, year (best-effort extraction)  
 - **Work Experience**: Company, title, duration, bullet points, description  
@@ -31,12 +31,12 @@ This project demonstrates a full end-to-end pipeline including text extraction, 
 - **Community Service**  
 - **ML Metadata**: Clusters, transformer-detected name, transformer-detected skills
 
-### 🔹 **4. Clean JSON Output**
+### **4. Clean JSON Output**
 Final output stored as `output.json`, ready for downstream processing.
 
 ---
 
-## 🏃‍♂️ How to Run the Parser
+## How to Run the Parser
 
 ### Clone the repo
 ```bash
@@ -57,7 +57,7 @@ python run.py "path/to/resume.pdf"
 
 ---
 
-## 🧠 Transformer Models Used
+## Transformer Models Used
 
 ### **1. BERT (dslim/bert-base-NER)**
 Used for:
@@ -72,7 +72,7 @@ Used for:
 
 ---
 
-## 📌 Notes
+## Notes
 - No fine-tuning required — all models are pre-trained.
 - Fully modular — swap in/out components easily.
 - Designed to handle inconsistent real-world resumes.
