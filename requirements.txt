@@ -1,0 +1,10 @@
+pdfplumber
+python-docx
+docx2txt
+unidecode
+transformers
+torch
+sentence-transformers
+scikit-learn
+accelerate
+torch

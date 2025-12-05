@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Model caches
+*.npy
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+
+# Generated output files
+parsed_output.txt
+cleaned_output.txt
+sections.json
+final_struct*.json
+output.json
+bullets_embeddings.npy
+bullets_embeddings.csv
+bullets_texts.json
+bullets_clusters.json
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Cache folders
+.cache/
+huggingface/
